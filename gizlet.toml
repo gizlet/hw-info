@@ -1,0 +1,80 @@
+id = "io.gizlet.hw-info"
+version = "0.1.0"
+name = "HW Info"
+kind = "app"
+category = "app"
+subcategories = ["utility", "developer"]
+description = "See what is inside your handheld: board and chip, CPU and GPU clocks, the GPU driver, screen, every button and stick, storage, battery and wireless chips, then save a report to share without any personal data."
+color = "#14202C"
+license = "MIT"
+runtime = 1
+icon = "store/icon.png"
+cover = "store/cover.png"
+screenshots = [
+  "store/system.png",
+  "store/gpu.png",
+  "store/controls.png",
+  "store/cpu.png",
+  "store/storage.png",
+]
+
+[names]
+zh-CN = "硬件检测"
+
+[descriptions]
+zh-CN = "看看掌机里装的是什么：板卡和芯片、处理器与显卡频率、显卡驱动、屏幕、每个按键和摇杆、存储、电池和无线芯片，还能导出不含个人信息的报告分享给别人。"
+
+[about]
+en = "store/about.en.md"
+zh-CN = "store/about.zh-CN.md"
+
+# Gizlet OS only: it reads the handheld's own hardware.
+[[packages]]
+target = "aarch64-unknown-linux-gnu"
+tier = "lite"
+entry = "bin/hw-info"
+
+[[controls]]
+button = "l"
+action = "Previous page"
+actions = { zh-CN = "上一页" }
+
+[[controls]]
+button = "r"
+action = "Next page"
+actions = { zh-CN = "下一页" }
+
+[[controls]]
+button = "dpad"
+action = "Scroll the page"
+actions = { zh-CN = "滚动页面" }
+
+[[controls]]
+button = "a"
+action = "Start the button test (on Controls)"
+actions = { zh-CN = "开始按键测试（按键测试页）" }
+
+[[controls]]
+button = "y"
+action = "Test the rumble motor (on Controls)"
+actions = { zh-CN = "测试震动（按键测试页）" }
+
+[[controls]]
+button = "x"
+action = "Save a report"
+actions = { zh-CN = "导出报告" }
+
+[[controls]]
+button = "start"
+action = "Hold to leave the button test"
+actions = { zh-CN = "长按退出按键测试" }
+
+[[controls]]
+button = "select"
+action = "Switch between Chinese and English"
+actions = { zh-CN = "切换中文和英文" }
+
+[[controls]]
+button = "b"
+action = "Quit"
+actions = { zh-CN = "退出" }

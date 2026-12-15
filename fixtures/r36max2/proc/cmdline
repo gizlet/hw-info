@@ -1,0 +1,1 @@
+console=ttyS2,1500000 root=PARTUUID=6c5f2ad0-02 rootwait ro quiet androidboot.serialno=abc123 gizlet.board=r36max-1024
