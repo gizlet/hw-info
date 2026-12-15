@@ -1,0 +1,1 @@
+{"vendor": "Mesa", "renderer": "Mali-G31 (Panfrost)", "version": "OpenGL ES 3.1 Mesa 26.3.2", "glsl": "OpenGL ES GLSL ES 3.10", "max_texture": 8192, "max_samples": 4, "astc": true, "width": 1024, "height": 768, "refresh_hz": 60}
