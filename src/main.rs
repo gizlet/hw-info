@@ -126,7 +126,7 @@ fn main() {
         if KMS {
             ffi::SetTraceLogLevel(ffi::TraceLogLevel::LOG_ERROR as i32);
         }
-        let mut batch = Box::new(ffi::rlLoadRenderBatch(24, 4096));
+        let mut batch = Box::new(rayui::paint::load_render_batch(24, 4096));
         ffi::rlSetRenderBatchActive(batch.as_mut());
         ffi::SetExitKey(0);
         ffi::SetTargetFPS(60);
